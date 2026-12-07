@@ -2,12 +2,12 @@
 export liboqs
 
 JLLWrappers.@generate_wrapper_header("liboqs")
-JLLWrappers.@declare_library_product(liboqs, "@rpath/liboqs.8.dylib")
+JLLWrappers.@declare_library_product(liboqs, "@rpath/liboqs.9.dylib")
 function __init__()
     JLLWrappers.@generate_init_header()
     JLLWrappers.@init_library_product(
         liboqs,
-        "lib/liboqs.0.14.0.dylib",
+        "lib/liboqs.0.16.0.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 

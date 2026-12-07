@@ -2,7 +2,7 @@
 export liboqs
 
 JLLWrappers.@generate_wrapper_header("liboqs")
-JLLWrappers.@declare_library_product(liboqs, "liboqs.so.8")
+JLLWrappers.@declare_library_product(liboqs, "liboqs.so.9")
 function __init__()
     JLLWrappers.@generate_init_header()
     JLLWrappers.@init_library_product(
