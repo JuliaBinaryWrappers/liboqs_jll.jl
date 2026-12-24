@@ -1,160 +1,160 @@
 [[liboqs]]
 arch = "aarch64"
-git-tree-sha1 = "b429edc32c5c7540d44947f1dfd96f0bf0e184a7"
+git-tree-sha1 = "cdcdb38c1bb87be8511298df72d502572e09f654"
 os = "macos"
 
     [[liboqs.download]]
-    sha256 = "0b1e20a7a436d9ded3b976a48be3ea946a24d21a9c649aaef844e70d1232b7de"
-    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.16.0+0/liboqs.v0.16.0.aarch64-apple-darwin.tar.gz"
+    sha256 = "d68709bb06977ef87566b55ae939bc3b8eba27b40db7fadf566efb134f41b0e8"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.aarch64-apple-darwin.tar.gz"
 [[liboqs]]
 arch = "aarch64"
-git-tree-sha1 = "1fc42ba55f726c48affe3479b7a4697c9359caec"
+git-tree-sha1 = "c772df4afa0d7ccbd85cf5f4050e38f4ba6f3b2c"
 libc = "glibc"
 os = "linux"
 
     [[liboqs.download]]
-    sha256 = "b99dd11952dd838475fc94b4611771a4c92ea0711f12e1d770f63dcc1cf2d377"
-    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.16.0+0/liboqs.v0.16.0.aarch64-linux-gnu.tar.gz"
+    sha256 = "c816cbd17b8c03895d0c2883897f75ff3642969ca23cb4bf580812775beb0692"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.aarch64-linux-gnu.tar.gz"
 [[liboqs]]
 arch = "aarch64"
-git-tree-sha1 = "bf6c0d5dac7ce83739c1ba999790c9628330f1e4"
+git-tree-sha1 = "246ac40513f6b487406e3733c68adc930d0987c9"
 libc = "musl"
 os = "linux"
 
     [[liboqs.download]]
-    sha256 = "d2f61591a36bb7b999963481819690be0ac17e0757848095533be210b9e3f8a8"
-    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.16.0+0/liboqs.v0.16.0.aarch64-linux-musl.tar.gz"
+    sha256 = "364545d38c02e8177980f28a63dbb27d609ad0dd04b75b2f121fa7393f1ed67c"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.aarch64-linux-musl.tar.gz"
 [[liboqs]]
 arch = "aarch64"
-git-tree-sha1 = "987cd452598c17ad2f5d0cb784f80e00926016ea"
+git-tree-sha1 = "2e9a10889d61296f0eb35f0c9dafb80467b4fd58"
 os = "freebsd"
 
     [[liboqs.download]]
-    sha256 = "98f96e4d97221613f21f881a025870a1807503752583ef1ba0a099a3982cb1e3"
-    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.16.0+0/liboqs.v0.16.0.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "54a7bcd379acf282f3c1971064e04d9851f00267040274c40c2dd6c5022d95bf"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.aarch64-unknown-freebsd.tar.gz"
 [[liboqs]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "c2e97a4d53f58a374d1ee6cc9482538a0545eb47"
+git-tree-sha1 = "b1b593692bb67a64f2c0af73b6b165f4e1ddca36"
 libc = "glibc"
 os = "linux"
 
     [[liboqs.download]]
-    sha256 = "84997b725027c05fbe2bfd56256e31d36ae55615dded67ea9dfb5f29717de43a"
-    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.16.0+0/liboqs.v0.16.0.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "fb85154173cfc9d21a65eb5af82a8c96c116bc1e368d6be2337f9a0cdbd4b4a2"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.armv6l-linux-gnueabihf.tar.gz"
 [[liboqs]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "b2b01dcfbf021a158abc87e3dffd548c506c7113"
+git-tree-sha1 = "152c1d00b6d5df107d7b8065893fe7b0a1b46d82"
 libc = "musl"
 os = "linux"
 
     [[liboqs.download]]
-    sha256 = "8afae4ad17678c16be3f7dd5af950e2d0dc1fe884c5d66caf968cc008813841a"
-    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.16.0+0/liboqs.v0.16.0.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "79ece499724cb5da9ac96a3ddcdb7fa1bb6e1d63e946b81304ef33af7057fccc"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.armv6l-linux-musleabihf.tar.gz"
 [[liboqs]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "dfebb089f8b49d5fff7395ae3ba45e97c6d5c2b0"
+git-tree-sha1 = "59950b50cc7cd36f973dbc786167de198da89b46"
 libc = "glibc"
 os = "linux"
 
     [[liboqs.download]]
-    sha256 = "ccda2c72573f472d35ac4447e59c94e328b2e1f8430d161eff416344ce75abf7"
-    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.16.0+0/liboqs.v0.16.0.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "4f94af3761a1f1691f623a77ae33313914903f1b6c478eb9c267089702856954"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.armv7l-linux-gnueabihf.tar.gz"
 [[liboqs]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "f0b285f9ccf9b09015f185eac8824501ea134288"
+git-tree-sha1 = "77de3e60fbe01c47b9300391a261590954fc7eb7"
 libc = "musl"
 os = "linux"
 
     [[liboqs.download]]
-    sha256 = "9dfece07556e8ff75ff9deece6cea115599d74ccb179bacb7da0b30a98c3909f"
-    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.16.0+0/liboqs.v0.16.0.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "4ddbf886aed5d9ecb7a60222e48ca7f72ac909324afd770715824d6e846b2b8c"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.armv7l-linux-musleabihf.tar.gz"
 [[liboqs]]
 arch = "i686"
-git-tree-sha1 = "d44b939d31d45e11e0a30ea35285698638643c53"
+git-tree-sha1 = "6a70836f887cc60cb9659d53c5efe45540ab9555"
 libc = "glibc"
 os = "linux"
 
     [[liboqs.download]]
-    sha256 = "9083f486fcaa04d65f9aedc9c0306208250a22a1840013d4368734c53c63c1ce"
-    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.16.0+0/liboqs.v0.16.0.i686-linux-gnu.tar.gz"
+    sha256 = "8152da7417ac9e932921424473237dda57c06380b8b23c6deda1707bcd12eaa6"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.i686-linux-gnu.tar.gz"
 [[liboqs]]
 arch = "i686"
-git-tree-sha1 = "9946663810ca8a601a8a6284a9bc5a2d01007591"
+git-tree-sha1 = "83f67967638fb2a5dfe181dc30b49651f8cac72e"
 libc = "musl"
 os = "linux"
 
     [[liboqs.download]]
-    sha256 = "1c071093d246ba5e2366627820ddfb72027ba98e29742296b986d82ff72fd421"
-    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.16.0+0/liboqs.v0.16.0.i686-linux-musl.tar.gz"
+    sha256 = "9d6be2397ca197e928df9d47115ab1e1474ad0eef9df80860e644a0cfb477994"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.i686-linux-musl.tar.gz"
 [[liboqs]]
 arch = "i686"
-git-tree-sha1 = "d2d364d1fa377b1513bee6022efcf897a5c58915"
+git-tree-sha1 = "b8284d5d3e26b2308b7674f3f180e7351e9f73f8"
 os = "windows"
 
     [[liboqs.download]]
-    sha256 = "7128b9bbebacccec9d56629f6045870c401f778ff207ccf7ef3302ccaa540f11"
-    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.16.0+0/liboqs.v0.16.0.i686-w64-mingw32.tar.gz"
+    sha256 = "dd40947a697999808e7e9e976535dd1076b57930473c714de96deb1dbd14c633"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.i686-w64-mingw32.tar.gz"
 [[liboqs]]
 arch = "powerpc64le"
-git-tree-sha1 = "43a1c45836c443c89447b82ca8f09c7bd922f8f3"
+git-tree-sha1 = "f05da6bc9910c7810eefbe61c7f12bec41d7e60e"
 libc = "glibc"
 os = "linux"
 
     [[liboqs.download]]
-    sha256 = "663a7caf762d1bc2014d7cc9d8b74ad7cc32f628a37b2941875af3f362800e20"
-    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.16.0+0/liboqs.v0.16.0.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "44df4b73769c40b1a10258e7d83c4bf95ee2bf9d68bd6d412d608850c16a6628"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.powerpc64le-linux-gnu.tar.gz"
 [[liboqs]]
 arch = "riscv64"
-git-tree-sha1 = "7863139f3cc852ab6946fae2f289e24a9c32d7a9"
+git-tree-sha1 = "59f87c82e7dfda46243cd85fda27c5045a9a44f9"
 libc = "glibc"
 os = "linux"
 
     [[liboqs.download]]
-    sha256 = "6939e3f40750e9776558f25c024324203fd2817344243371e982f39d42dbd288"
-    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.16.0+0/liboqs.v0.16.0.riscv64-linux-gnu.tar.gz"
+    sha256 = "81ce2586657b6a90dd457b2789d5c30f05e4be97ac74aa56870f16357eb6a18d"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.riscv64-linux-gnu.tar.gz"
 [[liboqs]]
 arch = "x86_64"
-git-tree-sha1 = "13812f3811fb9ce99052d4e9f845ee405e419ccd"
+git-tree-sha1 = "66758a74a5b08bbb5b0a47f2e4b65b787b632e2c"
 os = "macos"
 
     [[liboqs.download]]
-    sha256 = "2a2361607b7295b91acaa36b3b58cd8269b088fe0eeef9647231a16024d8977a"
-    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.16.0+0/liboqs.v0.16.0.x86_64-apple-darwin.tar.gz"
+    sha256 = "0a9d640fae252ceae64ee67d5308c19756369fd76f96a4e97895dbdc4859659f"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.x86_64-apple-darwin.tar.gz"
 [[liboqs]]
 arch = "x86_64"
-git-tree-sha1 = "556be4c710e6811ceec6040d917930f29f65cde8"
+git-tree-sha1 = "b3f10c33b34a9cca7d5aee544f51369e90b89137"
 libc = "glibc"
 os = "linux"
 
     [[liboqs.download]]
-    sha256 = "dacc466c998aa0a79dbaeaa3fa754ed18763e6431e2f4c0c6091b26375828e32"
-    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.16.0+0/liboqs.v0.16.0.x86_64-linux-gnu.tar.gz"
+    sha256 = "2194f9d9dadca37772d8504441e67348bebec969a05f538e9319ee5731ae8b67"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.x86_64-linux-gnu.tar.gz"
 [[liboqs]]
 arch = "x86_64"
-git-tree-sha1 = "cfd721e257060e693e98ac18c1401bcd9c8a9e37"
+git-tree-sha1 = "06562cadb8bfbb1c7535d4a3ca412e589d05995f"
 libc = "musl"
 os = "linux"
 
     [[liboqs.download]]
-    sha256 = "d8ba75c35bb3e1b2be53a2f56ee0af75d0f8dd61003a626d318f60bfab9f9a2b"
-    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.16.0+0/liboqs.v0.16.0.x86_64-linux-musl.tar.gz"
+    sha256 = "c94146832c1549a8ab6e455cc7ac468e9c91d6d5a48c0a0a4d3d6111f15aa998"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.x86_64-linux-musl.tar.gz"
 [[liboqs]]
 arch = "x86_64"
-git-tree-sha1 = "2a976bf39840291d14d64cdc8bb536d3cbb0b471"
+git-tree-sha1 = "f5648bf5e68aa6129b55f78c6e87c1cb25589ae7"
 os = "freebsd"
 
     [[liboqs.download]]
-    sha256 = "0d422036c1cf9a800da284e217d8e12499279c7202c29b82a4e1bab655267d6a"
-    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.16.0+0/liboqs.v0.16.0.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "2781fef7ea48064e80ffd6f182b212e4e7b602f1d0774822bb8f768c96a222b3"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.x86_64-unknown-freebsd.tar.gz"
 [[liboqs]]
 arch = "x86_64"
-git-tree-sha1 = "42eebde1cd75d9f1c97924a08b5a3311493fd4d6"
+git-tree-sha1 = "f7bb7d88ce645bd8fb6f781910dd4aeaa8a8c7a5"
 os = "windows"
 
     [[liboqs.download]]
-    sha256 = "1ac4e269f452f95a1490e55559f2ba28498fdb350749c3ba410bc48e7670ab2c"
-    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.16.0+0/liboqs.v0.16.0.x86_64-w64-mingw32.tar.gz"
+    sha256 = "71f9f9c1b64aa0091301824fa1157531460e140d5b2c2e1b5b52f1641cbcb0d3"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.x86_64-w64-mingw32.tar.gz"
